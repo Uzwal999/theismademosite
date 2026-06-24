@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { cn } from "@/lib/utils";
+import { cn, publicAsset } from "@/lib/utils";
 
 type BrandLogoProps = {
   className?: string;
@@ -27,7 +27,7 @@ export function BrandLogo({
       aria-label="THE ISMA home"
     >
       <Image
-        src="/brand/the-isma-logo.png"
+        src={publicAsset("/brand/the-isma-logo.png")}
         alt="THE ISMA"
         width={100}
         height={60}

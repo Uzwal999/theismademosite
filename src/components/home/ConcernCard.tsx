@@ -2,6 +2,8 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 
+import { publicAsset } from "@/lib/utils";
+
 type ConcernCardProps = {
   title: string;
   text: string;
@@ -36,7 +38,7 @@ export function ConcernCard({
 
       <div className="relative mt-auto h-44 overflow-hidden bg-[#F8F4EC]">
         <Image
-          src={image}
+          src={publicAsset(image)}
           alt={alt}
           fill
           sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"

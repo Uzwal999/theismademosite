@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Search, SlidersHorizontal, X } from "lucide-react";
 
 import { FilterDrawer } from "@/components/commerce/FilterDrawer";
@@ -51,6 +51,18 @@ export function ShopPageClient({
   const [query, setQuery] = useState("");
   const [sortBy, setSortBy] = useState("featured");
   const [isFilterOpen, setIsFilterOpen] = useState(false);
+
+  useEffect(() => {
+    const loadUrlFilters = window.setTimeout(() => {
+      const params = new URLSearchParams(window.location.search);
+
+      setSelectedCategory(params.get("category") ?? initialCategory);
+      setSelectedConcern(params.get("concern") ?? initialConcern);
+      setSelectedFilter(params.get("filter") ?? initialFilter);
+    }, 0);
+
+    return () => window.clearTimeout(loadUrlFilters);
+  }, [initialCategory, initialConcern, initialFilter]);
 
   const filteredProducts = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();

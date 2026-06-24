@@ -14,6 +14,7 @@ import { TrustBar } from "@/components/home/TrustBar";
 import { NewsletterSignup } from "@/components/layout/NewsletterSignup";
 import { ButtonLink } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { publicAsset } from "@/lib/utils";
 import {
   concerns,
   ingredientSpotlights,
@@ -128,7 +129,7 @@ export default function Home() {
           <div className="scroll-reveal grid gap-5">
             <div className="relative min-h-[280px] overflow-hidden rounded-[2rem] shadow-[0_24px_70px_rgba(47,74,61,0.16)]">
               <Image
-                src="/lifestyle/hemp-cream-model.jpg"
+                src={publicAsset("/lifestyle/hemp-cream-model.jpg")}
                 alt="THE ISMA body care product in a natural skincare routine"
                 fill
                 sizes="(min-width: 1024px) 55vw, 100vw"

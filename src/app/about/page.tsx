@@ -4,6 +4,7 @@ import { ArrowRight, CheckCircle2, Leaf, ShieldCheck, Sparkles } from "lucide-re
 
 import { ButtonLink } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { publicAsset } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "About",
@@ -34,7 +35,7 @@ export default function AboutPage() {
     <div className="bg-[#F8F4EC]">
       <section className="relative overflow-hidden bg-[#2F4A3D] py-24 text-white">
         <Image
-          src="/lifestyle/hemp-cream-model.jpg"
+          src={publicAsset("/lifestyle/hemp-cream-model.jpg")}
           alt="THE ISMA natural skincare routine"
           fill
           sizes="100vw"
@@ -76,7 +77,7 @@ export default function AboutPage() {
           <div className="overflow-hidden rounded-[2rem] bg-white shadow-[0_24px_70px_rgba(47,74,61,0.12)]">
             <div className="relative h-72">
               <Image
-                src="/lifestyle/hemp-cream-banner.jpg"
+                src={publicAsset("/lifestyle/hemp-cream-banner.jpg")}
                 alt="THE ISMA hemp cream product on a natural beauty background"
                 fill
                 sizes="(min-width: 1024px) 55vw, 100vw"

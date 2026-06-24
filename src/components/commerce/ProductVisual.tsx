@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 import type { Product } from "@/data/products";
-import { cn } from "@/lib/utils";
+import { cn, publicAsset } from "@/lib/utils";
 
 type ProductVisualProps = {
   product: Product;
@@ -30,7 +30,7 @@ export function ProductVisual({
         )}
       >
         <Image
-          src={product.image}
+          src={publicAsset(product.image)}
           alt={product.alt}
           fill
           sizes={

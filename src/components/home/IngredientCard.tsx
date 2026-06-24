@@ -1,6 +1,8 @@
 import Image from "next/image";
 import type { LucideIcon } from "lucide-react";
 
+import { publicAsset } from "@/lib/utils";
+
 type IngredientCardProps = {
   name: string;
   text: string;
@@ -20,7 +22,7 @@ export function IngredientCard({
     <article className="group min-w-[250px] overflow-hidden rounded-[1.7rem] border border-white/70 bg-white/78 shadow-[0_18px_45px_rgba(47,74,61,0.08)] backdrop-blur transition duration-300 hover:-translate-y-1 hover:bg-white">
       <div className="relative h-36 bg-[#F8F4EC]">
         <Image
-          src={image}
+          src={publicAsset(image)}
           alt={alt}
           fill
           sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 75vw"

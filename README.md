@@ -27,3 +27,13 @@ Open [http://localhost:3000](http://localhost:3000) to view the storefront.
 npm run lint
 npm run build
 ```
+
+## GitHub Pages
+
+This repo includes a GitHub Actions workflow for GitHub Pages. In GitHub, open
+Settings -> Pages and set the source to GitHub Actions. Pushes to `main` will
+build a static export and deploy it to:
+
+```text
+https://uzwal999.github.io/theismademosite/
+```
