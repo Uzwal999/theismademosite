@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[76876,["/theismademosite/_next/static/chunks/19nlqnvwe-lbg.js","/theismademosite/_next/static/chunks/14mrh2-p_w84d.js","/theismademosite/_next/static/chunks/1bmr-9td12_xd.js","/theismademosite/_next/static/chunks/030qfw2m3nl5k.js"],"ProductPageClient"]
+3:I[97367,["/theismademosite/_next/static/chunks/19nlqnvwe-lbg.js","/theismademosite/_next/static/chunks/14mrh2-p_w84d.js","/theismademosite/_next/static/chunks/1bmr-9td12_xd.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"product":{"id":"argan-oil","slug":"argan-oil","name":"Argan Oil","category":"Haircare","price":"£17.00","priceValue":17,"shortDescription":"A versatile oil for skin, hair, and body care.","keyBenefit":"A softening everyday beauty essential.","ingredients":["Argan Oil"],"concerns":["Hair Nourishment","Dry Skin","Natural Oils"],"badge":"Natural Care","image":"/products/argan-oil.png","alt":"THE ISMA Argan Oil bottle","colorway":{"from":"#DCA35E","to":"#F8F4EC","accent":"#A46F4D"}}}],[["$","script","script-0",{"src":"/theismademosite/_next/static/chunks/030qfw2m3nl5k.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"TpXud8_7zF6g08j8XvaVA"}
+5:null
